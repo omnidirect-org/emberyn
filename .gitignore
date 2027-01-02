@@ -1,0 +1,19 @@
+# Build artifacts
+/target/
+/dist/
+/bin/
+*.exe
+*.pdb
+
+# Local runtime state
+.env
+data/
+*.db
+*.sqlite
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
